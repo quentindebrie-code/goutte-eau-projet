@@ -1,0 +1,7 @@
+﻿date,temp_max,temp_min,humidity_avg,pressure_avg,wind_avg,cloud_cover,temp_range,rain_tomorrow,territoire,cas,attendu
+2020-01-01,4.9,-1.0,97.0,,12.2,99.0,5.9,1,Paris (75),pression_absente,Suspendre si variable critique
+2020-01-01,120,-1.0,97.0,1026.6,12.2,99.0,5.9,1,Paris (75),temperature_impossible,Rejeter et signaler
+2020-01-01,4.9,-1.0,150,1026.6,12.2,99.0,5.9,1,Paris (75),humidite_impossible,Rejeter et signaler
+2020-01-01,4.9,-1.0,97.0,2000,12.2,99.0,5.9,1,Paris (75),pression_impossible,Rejeter et signaler
+2027-01-01,4.9,-1.0,97.0,1026.6,12.2,99.0,5.9,1,Paris (75),date_hors_calendrier,Rejeter la date orpheline
+2020-01-01,4.9,-1.0,97.0,1026.6,12.2,99.0,5.9,1,Paris (75),doublon_date,Détecter une répétition de date

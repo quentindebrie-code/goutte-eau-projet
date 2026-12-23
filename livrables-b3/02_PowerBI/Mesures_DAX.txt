@@ -1,0 +1,149 @@
+Source retenue =
+IF(NOT ISFILTERED(predictions[source_features]),"observee",SELECTEDVALUE(predictions[source_features]))
+
+Seuil choisi =
+SELECTEDVALUE(seuils[Seuil],0.5)
+
+Nombre predictions =
+VAR s=[Source retenue] RETURN IF(ISBLANK(s) || NOT(s IN {"observee","proxy_saisonnier"}),BLANK(),CALCULATE(COUNTROWS(FILTER(predictions,NOT ISBLANK(predictions[probabilite]) && predictions[probabilite]>=0 && predictions[probabilite]<=1)),KEEPFILTERS(predictions[source_features]=s)))
+
+Probabilite moyenne =
+VAR s=[Source retenue] RETURN IF(ISBLANK(s) || NOT(s IN {"observee","proxy_saisonnier"}),BLANK(),CALCULATE(AVERAGEX(FILTER(predictions,NOT ISBLANK(predictions[probabilite]) && predictions[probabilite]>=0 && predictions[probabilite]<=1),predictions[probabilite]),KEEPFILTERS(predictions[source_features]=s)))
+
+Risque faible =
+VAR s=[Source retenue] RETURN IF(ISBLANK(s) || NOT(s IN {"observee","proxy_saisonnier"}),BLANK(),CALCULATE(COUNTROWS(FILTER(predictions,NOT ISBLANK(predictions[probabilite]) && predictions[probabilite]>=0 && predictions[probabilite]<=1 && predictions[probabilite]<0.35)),KEEPFILTERS(predictions[source_features]=s)))
+
+Risque modere =
+VAR s=[Source retenue] RETURN IF(ISBLANK(s) || NOT(s IN {"observee","proxy_saisonnier"}),BLANK(),CALCULATE(COUNTROWS(FILTER(predictions,NOT ISBLANK(predictions[probabilite]) && predictions[probabilite]>=0 && predictions[probabilite]<=1 && predictions[probabilite]>=0.35 && predictions[probabilite]<0.60)),KEEPFILTERS(predictions[source_features]=s)))
+
+Risque eleve =
+VAR s=[Source retenue] RETURN IF(ISBLANK(s) || NOT(s IN {"observee","proxy_saisonnier"}),BLANK(),CALCULATE(COUNTROWS(FILTER(predictions,NOT ISBLANK(predictions[probabilite]) && predictions[probabilite]>=0 && predictions[probabilite]<=1 && predictions[probabilite]>=0.60)),KEEPFILTERS(predictions[source_features]=s)))
+
+Taux risque faible =
+DIVIDE([Risque faible],[Nombre predictions])
+
+Taux risque modere =
+DIVIDE([Risque modere],[Nombre predictions])
+
+Taux risque eleve =
+DIVIDE([Risque eleve],[Nombre predictions])
+
+Derniere date cible =
+VAR s=[Source retenue] RETURN IF(ISBLANK(s) || NOT(s IN {"observee","proxy_saisonnier"}),BLANK(),CALCULATE(MAX(predictions[date_cible]),KEEPFILTERS(predictions[source_features]=s)))
+
+Dernier risque =
+VAR d=[Derniere date cible] VAR s=[Source retenue] VAR v=CALCULATE(SELECTEDVALUE(predictions[version_modele]),KEEPFILTERS(predictions[date_cible]=d),KEEPFILTERS(predictions[source_features]=s)) VAR degrade=CALCULATE(MAX(qualite_donnees[mode_degrade]),REMOVEFILTERS(calendrier),REMOVEFILTERS(qualite_donnees[date]),qualite_donnees[date]=d-1) VAR valides=CALCULATE(SUM(qualite_donnees[nb_lignes_valides]),REMOVEFILTERS(calendrier),REMOVEFILTERS(qualite_donnees[date]),qualite_donnees[date]=d-1) RETURN IF(ISBLANK(d) || ISBLANK(v) || NOT CONTAINS(ALL(modeles[version]),modeles[version],v) || ISBLANK(degrade) || degrade<>0 || valides<=0,BLANK(),CALCULATE([Probabilite moyenne],KEEPFILTERS(predictions[date_cible]=d)))
+
+Bande derniere prevision =
+VAR p=[Dernier risque] RETURN IF(ISBLANK(p),"Indisponible",SWITCH(TRUE(),p<0.35,"Faible",p<0.60,"Modéré","Élevé"))
+
+VP =
+VAR s=[Source retenue] RETURN IF(ISBLANK(s) || NOT(s IN {"observee","proxy_saisonnier"}),BLANK(),CALCULATE(COALESCE(COUNTROWS(FILTER(predictions,NOT ISBLANK(predictions[probabilite]) && predictions[probabilite]>=0 && predictions[probabilite]<=1 && NOT ISBLANK(predictions[y_reel_aligne]) && predictions[y_reel_aligne]=1 && predictions[probabilite]>=[Seuil choisi])),0),KEEPFILTERS(predictions[source_features]=s),KEEPFILTERS(predictions[segment_evaluation]="test_reconstitue")))
+
+FP =
+VAR s=[Source retenue] RETURN IF(ISBLANK(s) || NOT(s IN {"observee","proxy_saisonnier"}),BLANK(),CALCULATE(COALESCE(COUNTROWS(FILTER(predictions,NOT ISBLANK(predictions[probabilite]) && predictions[probabilite]>=0 && predictions[probabilite]<=1 && NOT ISBLANK(predictions[y_reel_aligne]) && predictions[y_reel_aligne]=0 && predictions[probabilite]>=[Seuil choisi])),0),KEEPFILTERS(predictions[source_features]=s),KEEPFILTERS(predictions[segment_evaluation]="test_reconstitue")))
+
+VN =
+VAR s=[Source retenue] RETURN IF(ISBLANK(s) || NOT(s IN {"observee","proxy_saisonnier"}),BLANK(),CALCULATE(COALESCE(COUNTROWS(FILTER(predictions,NOT ISBLANK(predictions[probabilite]) && predictions[probabilite]>=0 && predictions[probabilite]<=1 && NOT ISBLANK(predictions[y_reel_aligne]) && predictions[y_reel_aligne]=0 && predictions[probabilite]<[Seuil choisi])),0),KEEPFILTERS(predictions[source_features]=s),KEEPFILTERS(predictions[segment_evaluation]="test_reconstitue")))
+
+FN =
+VAR s=[Source retenue] RETURN IF(ISBLANK(s) || NOT(s IN {"observee","proxy_saisonnier"}),BLANK(),CALCULATE(COALESCE(COUNTROWS(FILTER(predictions,NOT ISBLANK(predictions[probabilite]) && predictions[probabilite]>=0 && predictions[probabilite]<=1 && NOT ISBLANK(predictions[y_reel_aligne]) && predictions[y_reel_aligne]=1 && predictions[probabilite]<[Seuil choisi])),0),KEEPFILTERS(predictions[source_features]=s),KEEPFILTERS(predictions[segment_evaluation]="test_reconstitue")))
+
+Effectif evaluation =
+[VP]+[VN]+[FP]+[FN]
+
+Accuracy =
+DIVIDE([VP]+[VN],[Effectif evaluation])
+
+Precision =
+DIVIDE([VP],[VP]+[FP])
+
+Rappel =
+DIVIDE([VP],[VP]+[FN])
+
+F1 =
+DIVIDE(2*[VP],2*[VP]+[FP]+[FN])
+
+Ecart accuracy MVP =
+[Accuracy]-0.65
+
+Ecart F1 MVP =
+[F1]-0.60
+
+Accuracy publiee =
+CALCULATE(MAX(metriques[valeur]),metriques[metrique]="accuracy")
+
+F1 publie =
+CALCULATE(MAX(metriques[valeur]),metriques[metrique]="f1_score")
+
+ROC AUC publie =
+CALCULATE(MAX(metriques[valeur]),metriques[metrique]="roc_auc")
+
+Effectif test publie =
+CALCULATE(MAX(metriques[valeur]),metriques[metrique]="n_test_samples")
+
+Ecart AUC MVP =
+[ROC AUC publie]-0.65
+
+Statut MVP publie =
+IF(ISBLANK([Accuracy publiee]) || ISBLANK([F1 publie]) || ISBLANK([ROC AUC publie]),"Indéterminé",IF([Accuracy publiee]>=0.65 && [F1 publie]>=0.60 && [ROC AUC publie]>=0.65,"Conforme aux 3 seuils publiés","Sous au moins un seuil"))
+
+Lignes brutes =
+SUM(qualite_donnees[nb_lignes_brutes])
+
+Lignes valides =
+SUM(qualite_donnees[nb_lignes_valides])
+
+Taux validite =
+DIVIDE([Lignes valides],[Lignes brutes])
+
+Anomalies declarees =
+SUM(qualite_donnees[nb_valeurs_aberrantes])
+
+Jours mode degrade =
+COUNTROWS(FILTER(qualite_donnees,qualite_donnees[mode_degrade]=1))
+
+Cibles incoherentes =
+SUM(predictions[cible_source_incoherente])
+
+Derniere observation =
+MAX(observations[date])
+
+Age donnees jours =
+VAR d=CALCULATE(MAX(observations[date]),REMOVEFILTERS(calendrier)) RETURN IF(ISBLANK(d),BLANK(),DATEDIFF(d,TODAY(),DAY))
+
+Etat fraicheur =
+IF(ISBLANK([Age donnees jours]),"Indisponible",IF([Age donnees jours]>2,"Jeu historique périmé pour une décision actuelle","Données récentes"))
+
+Temperature max moyenne =
+AVERAGE(observations[temp_max])
+
+Humidite moyenne =
+AVERAGE(observations[humidity_avg])
+
+Pression moyenne =
+AVERAGE(observations[pressure_avg])
+
+Vent maximum moyen =
+AVERAGE(observations[wind_avg])
+
+Importance =
+SUM(importance_variables[importance])
+
+Probabilite observee =
+CALCULATE(AVERAGE(predictions[probabilite]),REMOVEFILTERS(predictions[source_features]),predictions[source_features]="observee")
+
+Probabilite proxy =
+CALCULATE(AVERAGE(predictions[probabilite]),REMOVEFILTERS(predictions[source_features]),predictions[source_features]="proxy_saisonnier")
+
+Ecart sources points =
+VAR a=[Probabilite observee] VAR b=[Probabilite proxy] RETURN IF(ISBLANK(a) || ISBLANK(b),BLANK(),100*(a-b))
+
+Contexte =
+"Paris (75) | Source : " & COALESCE([Source retenue],"sélection multiple indéterminée") & " | Modèle : " & SELECTEDVALUE(modeles[version],"plusieurs") & " | Seuil : " & FORMAT([Seuil choisi],"0.00") & " | Dates : " & FORMAT(MIN(calendrier[date]),"dd/MM/yyyy") & "–" & FORMAT(MAX(calendrier[date]),"dd/MM/yyyy")
+
+Limites modele =
+SELECTEDVALUE(modeles[limites_connues],"Sélectionner une version du modèle")
+
+Cellule confusion =
+VAR r=SELECTEDVALUE(Confusion[Reel]) VAR p=SELECTEDVALUE(Confusion[Predit]) RETURN SWITCH(r & "|" & p,"Sec|Sec",[VN],"Sec|Pluie",[FP],"Pluie|Sec",[FN],"Pluie|Pluie",[VP],BLANK())

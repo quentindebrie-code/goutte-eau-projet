@@ -1,0 +1,55 @@
+{
+  "commit": "4cb262ed21fa2ed204edcfabe4f7ed7326299cf8",
+  "source": "https://github.com/quentindebrie-code/goutte-eau-projet",
+  "figma": "https://www.figma.com/design/IPj6VVIvVbPk4S6ouud8d2",
+  "audit_date": "2026-09-30",
+  "tables": {
+    "calendrier": 2420,
+    "modeles": 1,
+    "importance_variables": 9,
+    "predictions": 4838,
+    "metriques": 4,
+    "seuils": 19,
+    "observations": 2420,
+    "qualite_donnees": 2420
+  },
+  "cibles_source_incoherentes": 1514,
+  "reference_050": [
+    {
+      "source": "observee",
+      "seuil": 0.5,
+      "n": 483,
+      "VN": 207,
+      "FP": 88,
+      "FN": 66,
+      "VP": 122,
+      "accuracy": 0.6811594202898551,
+      "precision": 0.580952380952381,
+      "rappel": 0.648936170212766,
+      "f1": 0.6130653266331658
+    },
+    {
+      "source": "proxy_saisonnier",
+      "seuil": 0.5,
+      "n": 483,
+      "VN": 161,
+      "FP": 134,
+      "FN": 81,
+      "VP": 107,
+      "accuracy": 0.5548654244306418,
+      "precision": 0.44398340248962653,
+      "rappel": 0.5691489361702128,
+      "f1": 0.4988344988344988
+    }
+  ],
+  "source_hashes": {
+    "calendrier.csv": "af3bc6e85e89d1f8c6f2a46773902072abfa2ba3989628df02cdb25def0faefa",
+    "modeles.csv": "cbe19db9a8ea8b7e60d0e7eacad60e8143be0641bad32a2cb40db34ed0f12560",
+    "importance_variables.csv": "bc031be4c6812d465ab2c18a8d91d99b9329055f2f5b91a6bf0c9e9ccdbaa65b",
+    "predictions.csv": "129625356302479021162244638c79db4faf0a0b0db2ab82e0ee75da6c314a90",
+    "metriques.csv": "14c87836b9cabae44031df6cd5cd5053d5359e58114a1f49c0963bae42066aee",
+    "seuils.csv": "9df062a1dd9cdf0fe6dfe4cb1c6b2af7c13eed231a793770db9738efd57f7df6",
+    "observations.csv": "5b6939b3a53c920f5c3f138ee1e5f2d9e35a4493501ab36fb90d065554bcced7",
+    "qualite_donnees.csv": "b3fdfba8a9e05472fa3eae648ba553885a5613b7a1281b9b5b825687bad5e3e0"
+  }
+}

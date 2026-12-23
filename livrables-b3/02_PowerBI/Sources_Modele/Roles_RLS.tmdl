@@ -1,0 +1,8 @@
+createOrReplace
+ role 'Agriculteur Paris'
+  modelPermission: read
+  tablePermission observations = [territoire]="Paris (75)"
+  tablePermission predictions = [territoire]="Paris (75)"
+  tablePermission qualite_donnees = [territoire]="Paris (75)"
+ role Superviseur
+  modelPermission: read

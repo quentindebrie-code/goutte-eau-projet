@@ -1,0 +1,722 @@
+[
+ {
+  "fichier": "00_Lisez-moi_B3.pdf",
+  "octets": 47558,
+  "sha256": "2fcb20eec0014b3d4cabb35c90f82d340fb7a6660304fa915701d0a815a8939f"
+ },
+ {
+  "fichier": "01_Figma/Accueil_Export_2026-10-07.png",
+  "octets": 191689,
+  "sha256": "f2689fd329d77873ff1d185e1c35dcd21a0728219195382a59aa6d090d5bafdf"
+ },
+ {
+  "fichier": "01_Figma/Contrastes_Calcules.json",
+  "octets": 1236,
+  "sha256": "087468ad8b52c9becec0aae05efa02b790824f7cce4b6aa25392825b13e5b94d"
+ },
+ {
+  "fichier": "01_Figma/Desktop_22_Ecrans.pdf",
+  "octets": 9684186,
+  "sha256": "fe76bf5a6955cde5f6aff886d32f0b35c0620a417e7b0179edcff5af085c15cc"
+ },
+ {
+  "fichier": "01_Figma/Guide_UI_Accessibilite.pdf",
+  "octets": 53282,
+  "sha256": "2f3b610e2cf720e90d814c7d1bd2aeac26ba5147d4d3d648f876839257055c3e"
+ },
+ {
+  "fichier": "01_Figma/Maquettes_B3.pdf",
+  "octets": 10093793,
+  "sha256": "62719bd86a562bd0ac2d828f13ae01dd75b4857db92106b2b73e378a29930ee7"
+ },
+ {
+  "fichier": "01_Figma/Mobile_6_Ecrans.pdf",
+  "octets": 1364286,
+  "sha256": "91c42b1d49c74f41acf6234d623ee1b878a57469e95cd22929619b1d76a43cac"
+ },
+ {
+  "fichier": "01_Figma/Projet_Goutte_Eau_B3.fig",
+  "octets": 228111,
+  "sha256": "0a01ea4805b5107e254cc26061330e3822e70da4b5dc4fa4f15d5e5509688863"
+ },
+ {
+  "fichier": "01_Figma/Verification_Exports_2026-10-07.json",
+  "octets": 749,
+  "sha256": "f09d1251e3d8019cf527d220104240f4d3e48befcbc21b7f86020ac70d5e0b26"
+ },
+ {
+  "fichier": "01_Figma/lien.txt",
+  "octets": 240,
+  "sha256": "046cb044660faa75f62b0ea55427966cde765aa1e892411f25943ba4b0993159"
+ },
+ {
+  "fichier": "02_PowerBI/Export_Tableau_de_Bord.pdf",
+  "octets": 393427,
+  "sha256": "9281be69e92b1fa492cbd7e51d60a713e1dec666d2e30efc94ef708752affeed"
+ },
+ {
+  "fichier": "02_PowerBI/Mesures_DAX.txt",
+  "octets": 8063,
+  "sha256": "867b3eb3b9344414f86f919180c37a74326b36df1de359a06927469884455f1d"
+ },
+ {
+  "fichier": "02_PowerBI/Mesures_TMDL.tmdl",
+  "octets": 9756,
+  "sha256": "714397fbd451d6bcfa6b21fd1197e09023e9b5ac70b4ed7d9105dd3633616fb0"
+ },
+ {
+  "fichier": "02_PowerBI/Projet_Goutte_Eau_B3.pbix",
+  "octets": 477201,
+  "sha256": "798d3ae19129ded9bd69607249fb9b36c9b09344a1dd554bdc6f7886c7818bac"
+ },
+ {
+  "fichier": "02_PowerBI/Sources_Modele/Correctif_Compteurs_2026-10-05.tmdl",
+  "octets": 2113,
+  "sha256": "ff094a094e7cf201b960a373b1113d86b94cf6aae33188461e827b0f85ed0b16"
+ },
+ {
+  "fichier": "02_PowerBI/Sources_Modele/Finalisation_Service.tmdl",
+  "octets": 14970,
+  "sha256": "cdaa3d40806a087b9e3a181f6232095aa5367e19850e4fa3332009b41ad38244"
+ },
+ {
+  "fichier": "02_PowerBI/Sources_Modele/Lisez-moi.md",
+  "octets": 1030,
+  "sha256": "daa5ee40cc4309010ea86dacba9bc984ed947b60325996b79303bc38d6e2b80d"
+ },
+ {
+  "fichier": "02_PowerBI/Sources_Modele/Roles_RLS.tmdl",
+  "octets": 287,
+  "sha256": "c0a641cc8baa617b63227d29b6c635bc546ba0fc6a4a6587a744de58aef54bec"
+ },
+ {
+  "fichier": "02_PowerBI/Sources_Modele/Verification.json",
+  "octets": 1351,
+  "sha256": "284db4159f506ac729458eefa285b04a0edffba31cfdc551fa120a919f5ef559"
+ },
+ {
+  "fichier": "02_PowerBI/Sources_Modele/calendrier.m",
+  "octets": 20133,
+  "sha256": "4c3524055a537e868bb20d9d82ac453aafa242fc2c4007697aa791fd08bbcb4e"
+ },
+ {
+  "fichier": "02_PowerBI/Sources_Modele/importance_variables.m",
+  "octets": 711,
+  "sha256": "4cc82c23a63b0f0670aae4906b69ec1a345ac8b6d276115dfa246f7ca1a3f729"
+ },
+ {
+  "fichier": "02_PowerBI/Sources_Modele/metriques.m",
+  "octets": 631,
+  "sha256": "ab00860b9d448e8c5ac4ab8d493a25ca61d4063272f9286a7275f3551266ffb7"
+ },
+ {
+  "fichier": "02_PowerBI/Sources_Modele/modeles.m",
+  "octets": 1388,
+  "sha256": "fe370efea59295987dd7bb70258298437e8a8ffbd8a278807d82afd722ab3c7b"
+ },
+ {
+  "fichier": "02_PowerBI/Sources_Modele/observations.m",
+  "octets": 51250,
+  "sha256": "051849e05f91a65637c3c115bf95b1baaa7d2d87f052b4f5e2ffbeb543d265c0"
+ },
+ {
+  "fichier": "02_PowerBI/Sources_Modele/predictions.m",
+  "octets": 65608,
+  "sha256": "549e23c3ea9286a35ebd1c360735646c1f01f53b7af53b3074710abfdb8ed275"
+ },
+ {
+  "fichier": "02_PowerBI/Sources_Modele/qualite_donnees.m",
+  "octets": 8642,
+  "sha256": "5858f30c752346425d3d8ffcc8a351b545d7af2035552de1c929129249bb3bf8"
+ },
+ {
+  "fichier": "02_PowerBI/Sources_Modele/seuils.m",
+  "octets": 510,
+  "sha256": "bb66645f0ceab680d58b17806c3e475d01ecdb53aed600d4a193acceffd31fea"
+ },
+ {
+  "fichier": "03_Donnees/CSV_B3/calendrier.csv",
+  "octets": 131982,
+  "sha256": "02a53e0e321cbda3a8528c99e4ab764d3af2dc8a679d9d91fea351f06c95183c"
+ },
+ {
+  "fichier": "03_Donnees/CSV_B3/importance_variables.csv",
+  "octets": 268,
+  "sha256": "750c6493c60272f037a171815dba3221278c0c50e5e74ffc38cf85d482f1d209"
+ },
+ {
+  "fichier": "03_Donnees/CSV_B3/metriques.csv",
+  "octets": 131,
+  "sha256": "9e109d302c841edfed6d96ec7cf648576afac4b5ef7f75642ad2fa82725e70c1"
+ },
+ {
+  "fichier": "03_Donnees/CSV_B3/modeles.csv",
+  "octets": 837,
+  "sha256": "391366b5566babc1ef4f886a42285506a69731db6952076fac8cf4869b955723"
+ },
+ {
+  "fichier": "03_Donnees/CSV_B3/observations.csv",
+  "octets": 163303,
+  "sha256": "ddb95e35f3a9dd288f32343ebbee4c92db5a3d55faa3de82fe94ab2b68cc7933"
+ },
+ {
+  "fichier": "03_Donnees/CSV_B3/predictions.csv",
+  "octets": 607980,
+  "sha256": "150278cc08188b3565af96d1ee9cbbe2603892c1e9e11e10031f174ed458ae4e"
+ },
+ {
+  "fichier": "03_Donnees/CSV_B3/qualite_donnees.csv",
+  "octets": 75110,
+  "sha256": "f1ea3427a84368dba3c25c72329cdafbfa14c03471393e96919df615940596d7"
+ },
+ {
+  "fichier": "03_Donnees/CSV_B3/seuils.csv",
+  "octets": 115,
+  "sha256": "693630cbce87fa89d3afda2d91d38634af7f553f8ef3886962d77e59c1258c35"
+ },
+ {
+  "fichier": "03_Donnees/CSV_sources/calendrier.csv",
+  "octets": 129561,
+  "sha256": "af3bc6e85e89d1f8c6f2a46773902072abfa2ba3989628df02cdb25def0faefa"
+ },
+ {
+  "fichier": "03_Donnees/CSV_sources/importance_variables.csv",
+  "octets": 258,
+  "sha256": "bc031be4c6812d465ab2c18a8d91d99b9329055f2f5b91a6bf0c9e9ccdbaa65b"
+ },
+ {
+  "fichier": "03_Donnees/CSV_sources/metriques.csv",
+  "octets": 126,
+  "sha256": "14c87836b9cabae44031df6cd5cd5053d5359e58114a1f49c0963bae42066aee"
+ },
+ {
+  "fichier": "03_Donnees/CSV_sources/modeles.csv",
+  "octets": 828,
+  "sha256": "cbe19db9a8ea8b7e60d0e7eacad60e8143be0641bad32a2cb40db34ed0f12560"
+ },
+ {
+  "fichier": "03_Donnees/CSV_sources/observations.csv",
+  "octets": 134251,
+  "sha256": "5b6939b3a53c920f5c3f138ee1e5f2d9e35a4493501ab36fb90d065554bcced7"
+ },
+ {
+  "fichier": "03_Donnees/CSV_sources/predictions.csv",
+  "octets": 383408,
+  "sha256": "129625356302479021162244638c79db4faf0a0b0db2ab82e0ee75da6c314a90"
+ },
+ {
+  "fichier": "03_Donnees/CSV_sources/qualite_donnees.csv",
+  "octets": 46058,
+  "sha256": "b3fdfba8a9e05472fa3eae648ba553885a5613b7a1281b9b5b825687bad5e3e0"
+ },
+ {
+  "fichier": "03_Donnees/CSV_sources/seuils.csv",
+  "octets": 95,
+  "sha256": "9df062a1dd9cdf0fe6dfe4cb1c6b2af7c13eed231a793770db9738efd57f7df6"
+ },
+ {
+  "fichier": "03_Donnees/PGE_B3_Donnees.xlsx",
+  "octets": 574185,
+  "sha256": "0f2894b3d7d14e91ebd5c26aaf1fb96ada4bcf968489308049888da0a4519e35"
+ },
+ {
+  "fichier": "03_Donnees/Provenance.json",
+  "octets": 1834,
+  "sha256": "9786f21f7715ed56624650852afb5c29feaf51e092ecfd979f9409effad3cd00"
+ },
+ {
+  "fichier": "03_Donnees/References_Seuils.csv",
+  "octets": 3813,
+  "sha256": "d77f47b89afbdc091e7569d51f03bf46ec1c38b0cad9f731b81e4dfa54ffd414"
+ },
+ {
+  "fichier": "03_Donnees/dictionnaire_donnees.pdf",
+  "octets": 11936,
+  "sha256": "8134e5bf005c9e5f51f99c52cdd9217a852080048c54165718cdea14a47c1312"
+ },
+ {
+  "fichier": "03_Donnees/donnees_tests/Observations_Defaillantes.csv",
+  "octets": 739,
+  "sha256": "baba5f23a4ae2ed43a38a69ca79534a8aa20a9c17f3b9cdf13d9f731ba111de2"
+ },
+ {
+  "fichier": "03_Donnees/donnees_tests/Predictions_Limites.csv",
+  "octets": 1166,
+  "sha256": "8181afa4bec749d36eee0ab1d45e3b182d7cac299ebb59401997540bfa37d983"
+ },
+ {
+  "fichier": "03_Donnees/donnees_tests/Qualite_Incident.csv",
+  "octets": 194,
+  "sha256": "fc334246fb768a9921a254cdb27ae6bbe4850310ab2f5df1f18e2d15ef6d81e7"
+ },
+ {
+  "fichier": "03_Donnees/donnees_tests/RLS_Territoires.csv",
+  "octets": 185,
+  "sha256": "32b342fa77e97aeca9de4f02a6ff0fddb8384d6063b359bcc1600465f2d1eebb"
+ },
+ {
+  "fichier": "04_Tests/Evaluation_50_Mesures.dax",
+  "octets": 4183,
+  "sha256": "358e54630b2799bc94ff99e4573d3911515dc7cd89e4424d8e60bb2b74e70ef2"
+ },
+ {
+  "fichier": "04_Tests/Kit_Essais/Grille_Resultats_Essais.xlsx",
+  "octets": 7088,
+  "sha256": "2e92ba6cfbc3d34d0d591c1b101276182a50ecd29e135c4233bbf861da4c9fd9"
+ },
+ {
+  "fichier": "04_Tests/Kit_Essais/Kit_Essais_Situation.pdf",
+  "octets": 49804,
+  "sha256": "664170f9dee7204ae2afb66a4bf6807fcb8b3042105dd163f71b9dbcc4895fbf"
+ },
+ {
+  "fichier": "04_Tests/Plan_Tests.xlsx",
+  "octets": 12381,
+  "sha256": "8f61dd2632d702199ab726deb49670d86eb78bf14a34c4f87ead1af51cd11d27"
+ },
+ {
+  "fichier": "04_Tests/Preuves/Figma_Alternative_Corrigee_2026-10-02.png",
+  "octets": 85636,
+  "sha256": "f18970694d33ae511dc0ca707a68999e75e6282916d723c2a6bb4a8cdf8753d2"
+ },
+ {
+  "fichier": "04_Tests/Preuves/PowerBI_24_Controles_Natifs_2026-10-02.tsv",
+  "octets": 695,
+  "sha256": "af40eba11e762a254a9013610d803c0a91b74e84568c5cf524d8d09b82894883"
+ },
+ {
+  "fichier": "04_Tests/Preuves/PowerBI_27_Controles_Regression_2026-10-05.tsv",
+  "octets": 831,
+  "sha256": "7b23ada927c9a627e84b5d33f3407c44ef9d1aa676e309699687a7da5d478944"
+ },
+ {
+  "fichier": "04_Tests/Preuves/PowerBI_38_References_Brut_2026-10-05.tsv",
+  "octets": 3769,
+  "sha256": "be5372e2b23f387d77761f196fed0bca38496f29d741d14f25dce2095ab712ec"
+ },
+ {
+  "fichier": "04_Tests/Preuves/PowerBI_38_References_Natives_2026-10-05.png",
+  "octets": 103949,
+  "sha256": "6d5d11714334d06d1fe8689db633f5530e39f7d9ed5ceb0a1ec79ac93804b9ff"
+ },
+ {
+  "fichier": "04_Tests/Preuves/PowerBI_38_References_Natives_2026-10-05.tsv",
+  "octets": 3812,
+  "sha256": "b2528ed71aa00d52057ee0c3dd6c2a53d23e33f548629cfa6dfb7dd21ad87e67"
+ },
+ {
+  "fichier": "04_Tests/Preuves/PowerBI_50_Mesures_Natives_2026-10-02.tsv",
+  "octets": 1953,
+  "sha256": "3edaf13c5a775d15a8e7d617290c1d39ed6fcbd55bd5b687a5174519586c6ed0"
+ },
+ {
+  "fichier": "04_Tests/Preuves/PowerBI_7_Pages_Service_2026-10-02.json",
+  "octets": 2439,
+  "sha256": "e69cefa527fb5288e3b0b82e74f2f94951ac3c43992a4d4be5550ec3a67c23fd"
+ },
+ {
+  "fichier": "04_Tests/Preuves/PowerBI_Comparaison_38_References_2026-10-05.json",
+  "octets": 502,
+  "sha256": "04a9722106cf78c6a68b0e741f8de4184c0d55cd5fe53076add76fea49a8962c"
+ },
+ {
+  "fichier": "04_Tests/Preuves/PowerBI_Controles_Natifs_2026-10-02.png",
+  "octets": 144599,
+  "sha256": "ca7ea8bc0241f91e47d88fac8d1eeab1da6ce6083f3fa37583632a58cd771a86"
+ },
+ {
+  "fichier": "04_Tests/Preuves/PowerBI_Correctif_Compteurs_2026-10-05.png",
+  "octets": 136395,
+  "sha256": "74bba389027a6f06e3ef7eb10b1fc0fa1f287d6ee91d382a007deff921964c4d"
+ },
+ {
+  "fichier": "04_Tests/Preuves/PowerBI_Filtre_7_Jours_2026-10-02.png",
+  "octets": 64224,
+  "sha256": "735b048e43188bb056aee9b9e35ce65bfa257c3ba415da955c11a12e4227edce"
+ },
+ {
+  "fichier": "04_Tests/Preuves/PowerBI_Filtre_7_Jours_2026-10-02.txt",
+  "octets": 17901,
+  "sha256": "69872c0e5cc431c11298169dc941d494a6d436e362ac58f853eacd0ac272f9cb"
+ },
+ {
+  "fichier": "04_Tests/Preuves/PowerBI_Filtre_Version_2026-10-06.png",
+  "octets": 54495,
+  "sha256": "f2c0644151b906600aa1ed7db6d89a913aa564e509b15a6c364f298204321a43"
+ },
+ {
+  "fichier": "04_Tests/Preuves/PowerBI_Filtre_Version_2026-10-06.txt",
+  "octets": 12483,
+  "sha256": "9b992094e081d2682d67220114c5111cc1328bc6e1234dcf35077f6bc6723048"
+ },
+ {
+  "fichier": "04_Tests/Preuves/PowerBI_Import_Excel_Local_Refuse_2026-10-02.png",
+  "octets": 74778,
+  "sha256": "2f7564f69c67533ac21eea34b7043019cc67e1c52206f6814331357091639105"
+ },
+ {
+  "fichier": "04_Tests/Preuves/PowerBI_Modele_Relations_2026-10-07.png",
+  "octets": 83474,
+  "sha256": "ba21221fa28527c08150884c1a2d9b51fa237631e09bb22ec5b3955a8d553b93"
+ },
+ {
+  "fichier": "04_Tests/Preuves/PowerBI_Modele_Relations_2026-10-07.txt",
+  "octets": 13739,
+  "sha256": "569132128423c22a0b9f40201f5dec3b7c8c3ffe25ee5a74f52f3371bb2b277e"
+ },
+ {
+  "fichier": "04_Tests/Preuves/PowerBI_Modele_Relations_2026-10-07_Detail.png",
+  "octets": 232944,
+  "sha256": "f0a30791afd0b8207f1885e6d873bcc1be2bb34ebf07d4aa93b75b25ff91b5bc"
+ },
+ {
+  "fichier": "04_Tests/Preuves/PowerBI_Page_01_2026-10-02.png",
+  "octets": 71441,
+  "sha256": "080b82b9b4160d44744e35ba63196c2dbe8d08a899d79b7ddc9867eeff1cd275"
+ },
+ {
+  "fichier": "04_Tests/Preuves/PowerBI_Page_01_2026-10-02.txt",
+  "octets": 11460,
+  "sha256": "24fc148a2e13e66d74f519174c696f6f90cbd02c4f70d50346903b82951cdd46"
+ },
+ {
+  "fichier": "04_Tests/Preuves/PowerBI_Page_01_2026-10-02_Canevas.png",
+  "octets": 40553,
+  "sha256": "d0da2b2071a53726dc6804dd041e83ea4bb2b33f38a6e7e218df15cf3e3146fc"
+ },
+ {
+  "fichier": "04_Tests/Preuves/PowerBI_Page_02_2026-10-02.png",
+  "octets": 74092,
+  "sha256": "2cd4d5d95e87cac6622bf21bc752a86cc64edbc20a31ffe20fe0fc1d61def3cf"
+ },
+ {
+  "fichier": "04_Tests/Preuves/PowerBI_Page_02_2026-10-02.txt",
+  "octets": 18851,
+  "sha256": "1af489f0561f65f106c4a7e195189be21d313a69c0c4cdb0a8c1c885426c40ce"
+ },
+ {
+  "fichier": "04_Tests/Preuves/PowerBI_Page_02_2026-10-02_Canevas.png",
+  "octets": 41985,
+  "sha256": "ca198116dcec2a8a2ec80137fb73741903cd7a730cd03dfd8f29c88a4f8148fd"
+ },
+ {
+  "fichier": "04_Tests/Preuves/PowerBI_Page_03_2026-10-02.png",
+  "octets": 76306,
+  "sha256": "c2d15dbd6416754d72af8d4a83ec07451e628e67e6e8be7b5f5095db0ee197a4"
+ },
+ {
+  "fichier": "04_Tests/Preuves/PowerBI_Page_03_2026-10-02.txt",
+  "octets": 15369,
+  "sha256": "babd5aab68d2bd28c8c9635bc64b71627fe1b6c86005c0a32297bfad1510f547"
+ },
+ {
+  "fichier": "04_Tests/Preuves/PowerBI_Page_03_2026-10-02_Canevas.png",
+  "octets": 47439,
+  "sha256": "b2d460e65b2606256fd9d8ca89c8e9b4dfcf6bebc63a377233732844a3e3da11"
+ },
+ {
+  "fichier": "04_Tests/Preuves/PowerBI_Page_04_2026-10-02.png",
+  "octets": 62419,
+  "sha256": "2bd7411eb1a23713bbc68ae99cccd7cd911a4c7cc630b1bc99c6b9e90ad7110c"
+ },
+ {
+  "fichier": "04_Tests/Preuves/PowerBI_Page_04_2026-10-02.txt",
+  "octets": 12596,
+  "sha256": "ee5122ac40f2cabd7343b23ed64c0c2f3c9a92a2f1e59b8209c4546d664712f6"
+ },
+ {
+  "fichier": "04_Tests/Preuves/PowerBI_Page_04_2026-10-02_Canevas.png",
+  "octets": 31022,
+  "sha256": "ea96eef1e41444c2c62eabd855c025ca7e6a6f9f42228c50b0050f3f26d88ccd"
+ },
+ {
+  "fichier": "04_Tests/Preuves/PowerBI_Page_05_2026-10-02.png",
+  "octets": 65348,
+  "sha256": "eef297d1d035d7d0cf9e3a655befa02aa0e6a412bbdaa1206608df92d2fece19"
+ },
+ {
+  "fichier": "04_Tests/Preuves/PowerBI_Page_05_2026-10-02.txt",
+  "octets": 12318,
+  "sha256": "7ef7b10a738704eb6811232c44cfcc4ff1fdafa26608228a179a3db66415d7be"
+ },
+ {
+  "fichier": "04_Tests/Preuves/PowerBI_Page_05_2026-10-02_Canevas.png",
+  "octets": 35285,
+  "sha256": "5a4976be47f20998ec6754d937e1b5c68f6b41dad62b5a6c34d0da81a5aae004"
+ },
+ {
+  "fichier": "04_Tests/Preuves/PowerBI_Page_06_2026-10-02.png",
+  "octets": 72106,
+  "sha256": "f22f4d3082dabb71cc6fe394a1a55662caad43986092472fef8dd6fa5601ef69"
+ },
+ {
+  "fichier": "04_Tests/Preuves/PowerBI_Page_06_2026-10-02.txt",
+  "octets": 22332,
+  "sha256": "d14b14414ba41bec8fc1410006fad99f6d2e57e2773134b022a6b1027fd09e2b"
+ },
+ {
+  "fichier": "04_Tests/Preuves/PowerBI_Page_06_2026-10-02_Canevas.png",
+  "octets": 43006,
+  "sha256": "37c5cfedf8828cdd9a8ed1e6f7c61e30adb71f6ca46f08bcce8d28c31556670d"
+ },
+ {
+  "fichier": "04_Tests/Preuves/PowerBI_Page_07_2026-10-02.png",
+  "octets": 80563,
+  "sha256": "b22b7e5b9aaf832c4514f6240a75a22538d6c21cb0329ee585c58455641fe074"
+ },
+ {
+  "fichier": "04_Tests/Preuves/PowerBI_Page_07_2026-10-02.txt",
+  "octets": 10928,
+  "sha256": "6acb0bdfe6ee4a85af6e843fea548ff7abe99cfb1eed5ff5fb66383768aa5988"
+ },
+ {
+  "fichier": "04_Tests/Preuves/PowerBI_Page_07_2026-10-02_Canevas.png",
+  "octets": 49208,
+  "sha256": "1223283ff20879ac25a10284892b0a5a76a77a674dd05e2f8631be45a22f1d2f"
+ },
+ {
+  "fichier": "04_Tests/Preuves/PowerBI_Periode_Sans_Prevision_2026-10-02.png",
+  "octets": 61285,
+  "sha256": "14043a4200be2343db9f1e1a54b19c956849fe5a7ba8481ae040b74a023e1ab8"
+ },
+ {
+  "fichier": "04_Tests/Preuves/PowerBI_Periode_Sans_Prevision_2026-10-02.txt",
+  "octets": 19194,
+  "sha256": "e28c786e06d4bdffcc394f6e47215c14caffb75f596eab1fd0e60bb072c469b1"
+ },
+ {
+  "fichier": "04_Tests/Preuves/PowerBI_Rapport_Consultation_2026-10-05.png",
+  "octets": 91835,
+  "sha256": "a0d168c270a0743b9f032b5f11fc5650a05b01d6ba518c0a3a82e1aea8ebabe2"
+ },
+ {
+  "fichier": "04_Tests/Preuves/PowerBI_Seuil_045_2026-10-02.png",
+  "octets": 57735,
+  "sha256": "eda0a07f5044cc4253e171a79c98a96b7c8b3bbde12a0e3fda2fbaf589c4ab92"
+ },
+ {
+  "fichier": "04_Tests/Preuves/PowerBI_Seuil_045_2026-10-02.txt",
+  "octets": 13100,
+  "sha256": "c284558be94ce7781204ac6bbe91b4bd5df0509e5cbea7527d6dcfcff1c47a33"
+ },
+ {
+  "fichier": "04_Tests/Preuves/PowerBI_Seuil_050_2026-10-02.png",
+  "octets": 57582,
+  "sha256": "c695860ef9c654742c149bac63933f5b846daa0e1d36c877b1ece714edd53c01"
+ },
+ {
+  "fichier": "04_Tests/Preuves/PowerBI_Seuil_050_2026-10-02.txt",
+  "octets": 13098,
+  "sha256": "4beba655683fedf76f037ccd01ed194d750cc427f626cb73bcd3b0f0655ec410"
+ },
+ {
+  "fichier": "04_Tests/Preuves/PowerBI_Source_Proxy_2026-10-02.png",
+  "octets": 64411,
+  "sha256": "19fec2146fe29f453a2f8287c62642530b83c1b85fb3d93cb96b05ae2ae29951"
+ },
+ {
+  "fichier": "04_Tests/Preuves/PowerBI_Source_Proxy_2026-10-02.txt",
+  "octets": 18402,
+  "sha256": "16fa12c182ca8aca669f3c4248c840c0b432606d9429d4c70703f76d459fb6f6"
+ },
+ {
+  "fichier": "04_Tests/Preuves/Streamlit_Deploiement_2026-10-02.jpg",
+  "octets": 45128,
+  "sha256": "15b45ab89abcf509a47f882399f7aa2a9f33d8efc1b2cd24de0b2ded6b097a08"
+ },
+ {
+  "fichier": "04_Tests/Preuves/Streamlit_Export_Periode_2026-10-02.csv",
+  "octets": 2070,
+  "sha256": "875ca532b71011e4bd3d11f32b051b0fccacda15eecb02412101ce8440d821fc"
+ },
+ {
+  "fichier": "04_Tests/Preuves/Verification_PBIX_2026-12-01.json",
+  "octets": 608,
+  "sha256": "908a042ea79f84d3cb3750c21eab0e63b44266844c360477af44845fbf9fb4cf"
+ },
+ {
+  "fichier": "04_Tests/Rapport_Recette.pdf",
+  "octets": 51867,
+  "sha256": "214ad9fb31e11914442265cc634bdd50fb42f986b0a15244694a70d1c3dc9132"
+ },
+ {
+  "fichier": "04_Tests/Recette_Streamlit.xml",
+  "octets": 4649,
+  "sha256": "b1e1235538e1cfbf56ae967de40d109927079ecc3c85b9bccddea4353b0cd266"
+ },
+ {
+  "fichier": "04_Tests/Regression_27_Controles_2026-10-05.dax",
+  "octets": 4632,
+  "sha256": "025027ff5c6ca487324bd373c456f52c67da375660a67df9e6e1c9277cfa13db"
+ },
+ {
+  "fichier": "04_Tests/Resultats_Automatises.json",
+  "octets": 20268,
+  "sha256": "e6ac4aeefbee5ba33d5f35a76ebc0e33e6f4623205d6cf2f9a5f5b3dd0b9462f"
+ },
+ {
+  "fichier": "04_Tests/Resultats_Recette.json",
+  "octets": 22444,
+  "sha256": "ba881cb3698d9f0aa251b34ff2d71269a4a4e430120c8e226f1afa245d8bca40"
+ },
+ {
+  "fichier": "04_Tests/Resultats_Streamlit.json",
+  "octets": 951,
+  "sha256": "c51bf8c68734560c5f512960e38d0706c516c0f70f575635ea9d384453940afb"
+ },
+ {
+  "fichier": "04_Tests/Verification_38_References.dax",
+  "octets": 283,
+  "sha256": "5dd0371936fde9257f6f1edb3668b971875d913b7e82e70d8ce272947194ab33"
+ },
+ {
+  "fichier": "04_Tests/Verification_Native.dax",
+  "octets": 3526,
+  "sha256": "051b2d7e32188d2e43981720083b79f8b4f7e248db2fd0560b7d0ec204babf60"
+ },
+ {
+  "fichier": "05_Securite/B3_Cybersecurite_Controle_Maintenance.docx",
+  "octets": 52520,
+  "sha256": "1978ccfa579f5f74878a516e2db4d9018997b0761dedea25d75c4aaecc53350b"
+ },
+ {
+  "fichier": "05_Securite/B3_Cybersecurite_Controle_Maintenance.pdf",
+  "octets": 194044,
+  "sha256": "810ba0fdaa550f5ffc284e15c54068b49147f6c9e4b545e5c013f728e50c383f"
+ },
+ {
+  "fichier": "05_Securite/Reprise/Preparation_Application.json",
+  "octets": 1849,
+  "sha256": "b73bb7624532b41dc2e2090316da14f7174a32633ebe34260977419d32d6e6be"
+ },
+ {
+  "fichier": "05_Securite/Reprise/Preparation_Application.log",
+  "octets": 508,
+  "sha256": "ff2aa39db23bd8fe4542a8365cbad4931d0ba72323c797637d8bb33bee813eb6"
+ },
+ {
+  "fichier": "05_Securite/Reprise/Preuves_S04_2026-10-06/Resultat_S04.json",
+  "octets": 2109,
+  "sha256": "07ecfc6347d924695e94a80e581181ddacd9ab2964f74172a6ec5af76862a9bb"
+ },
+ {
+  "fichier": "05_Securite/Reprise/Preuves_S04_2026-10-06/copie_incident.sqlite",
+  "octets": 196608,
+  "sha256": "5a1ce1778ac312a814920078e16243e65dbd36fd8fde083b29af4e64997b4ad6"
+ },
+ {
+  "fichier": "05_Securite/Reprise/Preuves_S04_2026-10-06/journal.jsonl",
+  "octets": 2370,
+  "sha256": "10cfb623a1596540d720ab61bc8fcb1cf15372728d123a92516f1dab56d5402b"
+ },
+ {
+  "fichier": "05_Securite/Reprise/Preuves_S04_2026-10-06/restauration.sqlite",
+  "octets": 196608,
+  "sha256": "ad9d1a67f1c51fdf9a8d50e40a965b6bed1502aa49d9910a3fba786feb31070f"
+ },
+ {
+  "fichier": "05_Securite/Reprise/Preuves_S04_2026-10-06/sauvegarde.manifest.json",
+  "octets": 1051,
+  "sha256": "d93cb7dde9ce950aa4eb3aab0806bb335dc0c1a31c24897324ffcbd5d189106a"
+ },
+ {
+  "fichier": "05_Securite/Reprise/Preuves_S04_2026-10-06/sauvegarde.sqlite",
+  "octets": 196608,
+  "sha256": "ad9d1a67f1c51fdf9a8d50e40a965b6bed1502aa49d9910a3fba786feb31070f"
+ },
+ {
+  "fichier": "05_Securite/Reprise/Preuves_S04_2026-10-06/sauvegarde_alteree.sqlite",
+  "octets": 196608,
+  "sha256": "3d5ef0461898b8db06e122e495fb6be0dc51580187fe245757ce03eae7194adb"
+ },
+ {
+  "fichier": "05_Securite/Reprise/Validation_Restauration_Application.json",
+  "octets": 799,
+  "sha256": "f63c67b7bef4f9efe9bf6775bd156b360effc24deba5cc6a57951beecab5e56f"
+ },
+ {
+  "fichier": "05_Securite/Reprise/exercice_reprise.py",
+  "octets": 6433,
+  "sha256": "999d9331de8a8577d4a86d2ae9a0d5387410aa7d274c31ac25ade3c20e61b669"
+ },
+ {
+  "fichier": "05_Securite/Reprise/preparer_reference_app.py",
+  "octets": 2473,
+  "sha256": "ba50b4227aa6d118681ff517b5ee58b465817527a726b31d28d68c5fcf4d365a"
+ },
+ {
+  "fichier": "05_Securite/Reprise/reference.sqlite",
+  "octets": 196608,
+  "sha256": "ba0a6e54e0b395e9afd6b4f1a62a8aaf91efa05c99cadabbf09e6fe65d42b125"
+ },
+ {
+  "fichier": "05_Securite/Reprise/sqlite_maintenance.py",
+  "octets": 6734,
+  "sha256": "d7a7ea8cd09481b774b047ce7cc12cdea3b18df59610b7063ecb868dffcc5b50"
+ },
+ {
+  "fichier": "06_Documentation/B3_Document_Explicatif_General.docx",
+  "octets": 715424,
+  "sha256": "e50d7822bffe6d4b0af4841b6dc0cd787d784253d084cb465f87de0faf5dc2c5"
+ },
+ {
+  "fichier": "06_Documentation/B3_Document_Explicatif_General.pdf",
+  "octets": 765791,
+  "sha256": "1a19424fbc73863b491771deac7887aedd34d13265af5236fd2b93d003d161b5"
+ },
+ {
+  "fichier": "06_Documentation/Correctifs_Source/README.md",
+  "octets": 10331,
+  "sha256": "6cb484784e803c4fd10a41ca2ad4ef1a8e901d0964bc4ff1aea2d559c44081ce"
+ },
+ {
+  "fichier": "06_Documentation/Correctifs_Source/app.py",
+  "octets": 32,
+  "sha256": "f2813a27e108c70bebabb82e51b52a29a3780a1c14c29a91927ff68f08ad6285"
+ },
+ {
+  "fichier": "06_Documentation/Correctifs_Source/requirements.txt",
+  "octets": 100,
+  "sha256": "6cca7a6551931b7adffd4bd0d8ab766259f769410a430753c238f93e40abb056"
+ },
+ {
+  "fichier": "06_Documentation/Correctifs_Source/runtime.txt",
+  "octets": 12,
+  "sha256": "22fa90cd1f8121c0165c6df911d1ea71452a179460fbe371834bb792ba42f6c9"
+ },
+ {
+  "fichier": "06_Documentation/Correctifs_Source/src/app.py",
+  "octets": 12020,
+  "sha256": "398d6a7d6b6692948af328d6dd7565f7db938e7999e7885534b324a98d320833"
+ },
+ {
+  "fichier": "06_Documentation/Correctifs_Source/src/collect.py",
+  "octets": 8980,
+  "sha256": "e621e328fc56e7af04abc200a041162b106cce85c90482803dbc13eeb26bf529"
+ },
+ {
+  "fichier": "06_Documentation/Correctifs_Source/src/main.py",
+  "octets": 10402,
+  "sha256": "70e1962e0c5df33530aef8fd3e1552de0887ced6d24f368a170509ed8a661301"
+ },
+ {
+  "fichier": "06_Documentation/Correctifs_Source/src/train.py",
+  "octets": 10153,
+  "sha256": "ebde0b4d4feed60c1cbe7d9549df953ee3a74f8eec5799408a3b3b6282a4e2ee"
+ },
+ {
+  "fichier": "06_Documentation/Correctifs_Source/src/weather.py",
+  "octets": 7444,
+  "sha256": "8d8ab86364261ef072494ecd688967556ce91ac05233a79d3f4ba14a1f838142"
+ },
+ {
+  "fichier": "06_Documentation/Correctifs_Source/tests/test_api.py",
+  "octets": 5841,
+  "sha256": "b99e3901e1fd5bc0c4c6570a4676f81256714c70c6ce2ed9831b167226cf563a"
+ },
+ {
+  "fichier": "06_Documentation/Correctifs_Source/tests/test_weather.py",
+  "octets": 5480,
+  "sha256": "63312b673c5ec50cafcca0e2594bc0c674c76d5e7511ee6457b9d9eb0d45aaa1"
+ }
+]

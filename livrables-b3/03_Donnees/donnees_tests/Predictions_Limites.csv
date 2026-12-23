@@ -1,0 +1,7 @@
+﻿id_prediction,date_execution,date_cible,probabilite,niveau_risque,confiance,version_modele,source_features,y_reel,y_reel_aligne,cible_source_incoherente,segment_evaluation,date_features,territoire,cas,attendu
+1,2019-12-31T06:00:00,2020-01-02,.35,élevé,faible,1.0.0,proxy_saisonnier,1,1,0,entrainement_rejoue,2020-01-01,Paris (75),seuil_035,Modéré
+1,2019-12-31T06:00:00,2020-01-02,.60,élevé,faible,1.0.0,proxy_saisonnier,1,1,0,entrainement_rejoue,2020-01-01,Paris (75),seuil_060,Élevé
+1,2019-12-31T06:00:00,2020-01-02,0.6218,élevé,faible,1.0.0,inconnue,1,1,0,entrainement_rejoue,2020-01-01,Paris (75),source_inconnue,Rejeter ou mettre en quarantaine
+1,2019-12-31T06:00:00,2020-01-02,0.6218,élevé,faible,,proxy_saisonnier,1,1,0,entrainement_rejoue,2020-01-01,Paris (75),version_absente,Rejeter ou mettre en quarantaine
+1,2019-12-31T06:00:00,2020-01-02,.9,élevé,faible,1.0.0,observee,1,1,0,entrainement_rejoue,2020-01-01,Paris (75),ecart_observee,Écart de 80 points à signaler
+1,2019-12-31T06:00:00,2020-01-02,.1,élevé,faible,1.0.0,proxy_saisonnier,1,1,0,entrainement_rejoue,2020-01-01,Paris (75),ecart_proxy,Écart de 80 points à signaler

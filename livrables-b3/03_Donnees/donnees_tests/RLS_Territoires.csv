@@ -1,0 +1,3 @@
+id_test,territoire,date,probabilite,attendu_Agriculteur_Paris,attendu_Superviseur
+RLS_PARIS,Paris (75),2026-08-16,0.47,visible,visible
+RLS_LYON,Lyon (69),2026-08-16,0.62,masque,visible

@@ -1,0 +1,66 @@
+[
+  {
+    "usage": "Texte principal",
+    "texte": "#122C3B",
+    "fond": "#FFFFFF",
+    "ratio": 14.491294889140878,
+    "seuil": 4.5,
+    "passe": true
+  },
+  {
+    "usage": "Texte secondaire",
+    "texte": "#466271",
+    "fond": "#FFFFFF",
+    "ratio": 6.469616306162952,
+    "seuil": 4.5,
+    "passe": true
+  },
+  {
+    "usage": "Bouton principal",
+    "texte": "#FFFFFF",
+    "fond": "#155E85",
+    "ratio": 7.066761170514433,
+    "seuil": 4.5,
+    "passe": true
+  },
+  {
+    "usage": "Risque modéré",
+    "texte": "#7B4B00",
+    "fond": "#FFF3D6",
+    "ratio": 6.685073597013623,
+    "seuil": 4.5,
+    "passe": true
+  },
+  {
+    "usage": "Erreur",
+    "texte": "#9C302B",
+    "fond": "#FCEBE8",
+    "ratio": 6.334408417139005,
+    "seuil": 4.5,
+    "passe": true
+  },
+  {
+    "usage": "Succès",
+    "texte": "#1B6049",
+    "fond": "#E7F3EC",
+    "ratio": 6.544573276602549,
+    "seuil": 4.5,
+    "passe": true
+  },
+  {
+    "usage": "Navigation",
+    "texte": "#FFFFFF",
+    "fond": "#122C3B",
+    "ratio": 14.491294889140878,
+    "seuil": 4.5,
+    "passe": true
+  },
+  {
+    "usage": "Texte sur fond page",
+    "texte": "#122C3B",
+    "fond": "#F2F6F8",
+    "ratio": 13.32731141114126,
+    "seuil": 4.5,
+    "passe": true
+  }
+]

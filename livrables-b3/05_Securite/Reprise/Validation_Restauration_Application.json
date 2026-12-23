@@ -1,0 +1,25 @@
+{
+  "executed_at_utc": "2026-10-06T14:33:07.095862+00:00",
+  "status": "PASSÉ",
+  "functions": [
+    "src.train.load_data",
+    "src.train.build_features"
+  ],
+  "rows": 2420,
+  "input_features": [
+    "temp_max",
+    "temp_min",
+    "humidity_avg",
+    "pressure_avg",
+    "wind_avg",
+    "cloud_cover",
+    "temp_range",
+    "month",
+    "day_of_year"
+  ],
+  "reference_equals_restoration": true,
+  "feature_matrix_equals_reference": true,
+  "reference_logical_input_sha256": "ba0a6e54e0b395e9afd6b4f1a62a8aaf91efa05c99cadabbf09e6fe65d42b125",
+  "restored_file_sha256": "ad9d1a67f1c51fdf9a8d50e40a965b6bed1502aa49d9910a3fba786feb31070f",
+  "limitation": "Lecture et feature engineering applicatifs vérifiés ; pas de réentraînement, de basculement production ni de prédiction recalculée."
+}
