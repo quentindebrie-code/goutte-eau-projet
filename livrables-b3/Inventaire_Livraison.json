@@ -2,7 +2,7 @@
  {
   "fichier": "00_Lisez-moi_B3.pdf",
   "octets": 47558,
-  "sha256": "2fcb20eec0014b3d4cabb35c90f82d340fb7a6660304fa915701d0a815a8939f"
+  "sha256": "74c0c79a5b7d0be6c72e340b15c05679780947e7adf2ab2c48366eb1b1d4e721"
  },
  {
   "fichier": "01_Figma/Accueil_Export_2026-10-07.png",
@@ -656,13 +656,13 @@
  },
  {
   "fichier": "06_Documentation/B3_Document_Explicatif_General.docx",
-  "octets": 715424,
-  "sha256": "e50d7822bffe6d4b0af4841b6dc0cd787d784253d084cb465f87de0faf5dc2c5"
+  "octets": 715679,
+  "sha256": "cfac7e01c68cd0c922c232dd02d96dacc30076c491fe515a11aea3bb63e05c03"
  },
  {
   "fichier": "06_Documentation/B3_Document_Explicatif_General.pdf",
-  "octets": 765791,
-  "sha256": "1a19424fbc73863b491771deac7887aedd34d13265af5236fd2b93d003d161b5"
+  "octets": 752823,
+  "sha256": "5ecef29729b0488086c69b0e9a22f808cdc88a6b1cb00460667c9872a1a930b6"
  },
  {
   "fichier": "06_Documentation/Correctifs_Source/README.md",
